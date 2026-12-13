@@ -43,11 +43,5 @@ pipeline {
                 echo 'Task: Deploy the application to a production server. Tool: AWS EC2.'
             }
         }
-
-       stage('Complete') {
-            steps {
-                echo 'Complete.'
-            }
-        }
     }
 }
